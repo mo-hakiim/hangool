@@ -15,7 +15,6 @@ import {
   Phone,
   Mail,
   Inbox,
-  Lock,
   WifiOff,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -378,13 +377,6 @@ export function SiteFooter() {
             <span className="opacity-60">
               © {new Date().getFullYear()} Hangool Construction & Real Estate. {t.footer.rights}
             </span>
-            <a
-              href={`${import.meta.env.BASE_URL}admin`}
-              rel="nofollow"
-              className="footer-admin-link"
-            >
-              <Lock className="size-3.5" aria-hidden="true" /> {t.footer.admin}
-            </a>
           </div>
           <span className="opacity-60">{t.footer.tagline}</span>
         </div>
